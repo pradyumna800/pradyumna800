@@ -20,7 +20,7 @@
 - 📍 Based in Bhubaneswar, Odisha, India
 - 💼 **Open to work:** AI Engineer and Generative AI roles
 - 🧪 Completed the **QSpiders Incubation Program** (merit-based) in Python Full Stack Development and Data Analysis
-- 🌱 Currently learning **LangGraph** and going deeper into the maths behind AI/ML
+- 🌱 Currently learning **LangGraph** and agentic AI workflows
 
 ---
 
@@ -28,6 +28,8 @@
 
 ### 🤖 AI / ML (core focus)
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white) ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-EE4C2C?logo=pytorch&logoColor=white) ![LLMs](https://img.shields.io/badge/LLMs-412991) ![RAG](https://img.shields.io/badge/RAG-0A7B83) ![Vector DB](https://img.shields.io/badge/Vector%20DB-pgvector-336791?logo=postgresql&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?logo=googlegemini&logoColor=white)
+
+**Maths foundations for ML:** Linear Algebra · Calculus · Optimization · Statistics
 
 ### ⚙️ Backend (strong)
 ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/Django%20REST%20Framework-A30000) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
@@ -40,7 +42,6 @@
 
 ### 📚 Currently learning
 - **LangGraph** and agentic AI workflows
-- **Maths for ML:** Linear Algebra, Calculus, Optimization, Statistics
 
 ---
 
