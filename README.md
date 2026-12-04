@@ -1,48 +1,63 @@
 <h1 align="center">Hi, I'm Pradyumna Baral 👋</h1>
 
 <p align="center">
-  Final-year B.Tech CSE student · Data Analyst & Software Developer<br/>
-  I turn messy data into insights and ideas into working products.
+  B.Tech CSE graduate (2026) · AI Engineer / Generative AI<br/>
+  I build LLM-powered products, from RAG pipelines to deployed full-stack apps.
 </p>
 
 <p align="center">
   <a href="https://linkedin.com/in/pradyumnabaral"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?logo=linkedin&logoColor=white" /></a>
   <a href="mailto:pradyumnabaral800@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-D14836?logo=gmail&logoColor=white" /></a>
   <a href="https://huggingface.co/pradyumnabaral"><img src="https://img.shields.io/badge/Hugging%20Face-pradyumnabaral-FFD21E?logo=huggingface&logoColor=black" /></a>
+  <a href="https://documind-taupe.vercel.app/"><img src="https://img.shields.io/badge/Live%20Project-DocuMind-6C47FF" /></a>
 </p>
 
 ---
 
 ## 🙋 About Me
 
-- 🎓 Final-year B.Tech in Computer Science Engineering at **Gandhi Institute For Technology (GIFT), Bhubaneswar** (BPUT), CGPA 7.61
+- 🎓 Completed **B.Tech in Computer Science Engineering** (2026) from **Gandhi Institute For Technology (GIFT), Bhubaneswar** (BPUT), CGPA 7.61
 - 📍 Based in Bhubaneswar, Odisha, India
-- 💼 **Open to work:** Data Analyst and Software Developer roles
+- 💼 **Open to work:** AI Engineer and Generative AI roles
 - 🧪 Completed the **QSpiders Incubation Program** (merit-based) in Python Full Stack Development and Data Analysis
-- 🌱 Currently learning RAG, LLMs, embeddings, vector databases, and AI agents
+- 🌱 Currently learning **LangGraph** and going deeper into the maths behind AI/ML
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Languages:** ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+### 🤖 AI / ML (core focus)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white) ![Machine Learning](https://img.shields.io/badge/Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white) ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-EE4C2C?logo=pytorch&logoColor=white) ![LLMs](https://img.shields.io/badge/LLMs-412991) ![RAG](https://img.shields.io/badge/RAG-0A7B83) ![Vector DB](https://img.shields.io/badge/Vector%20DB-pgvector-336791?logo=postgresql&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?logo=googlegemini&logoColor=white)
 
-**Data & Analytics:** ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black) ![Excel](https://img.shields.io/badge/Excel-217346?logo=microsoftexcel&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C) ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF)
+### ⚙️ Backend (strong)
+![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/Django%20REST%20Framework-A30000) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
 
-**Web / Backend:** ![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white) ![DRF](https://img.shields.io/badge/DRF-A30000) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?logo=mongodb&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+### 📊 Data & Analytics
+![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white) ![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?logo=duckdb&logoColor=black) ![pandasql](https://img.shields.io/badge/pandasql-150458) ![EDA](https://img.shields.io/badge/EDA-555555) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?logo=powerbi&logoColor=black) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C) ![Seaborn](https://img.shields.io/badge/Seaborn-4C8CBF)
 
-**AI / ML:** ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikitlearn&logoColor=white) ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black) ![Gemini](https://img.shields.io/badge/Gemini-4285F4?logo=googlegemini&logoColor=white)
+### 🧩 Working knowledge (used in projects)
+![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white) ![HTML](https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white) ![Docker](https://img.shields.io/badge/Docker%20(basics)-2496ED?logo=docker&logoColor=white)
+
+### 📚 Currently learning
+- **LangGraph** and agentic AI workflows
+- **Maths for ML:** Linear Algebra, Calculus, Optimization, Statistics
 
 ---
 
 ## 🚀 Featured Projects
 
 ### 🧠 DocuMind: AI Document Chat (RAG SaaS)
-Upload multiple documents and chat with them using Retrieval-Augmented Generation.
-- **Architecture:** React frontend, Django backend (auth, users, usage), separate FastAPI service for embeddings and RAG
-- **Stack:** Neon Postgres + pgvector, Groq (chat), Gemini (embeddings)
+Upload multiple documents and have grounded conversations with them using Retrieval-Augmented Generation.
+- **Architecture:** React frontend, Django + DRF backend (auth, users, usage), and a separate FastAPI microservice for document processing, embeddings, and RAG
+- **Stack:** Neon Postgres with pgvector, Groq (chat), Gemini (embeddings)
 - **Deployed:** Vercel (frontend) and Render (backend services)
-- 🔗 [Live Demo](#) · [Source Code](#)
+- 🔗 **[Live Demo](https://documind-taupe.vercel.app/)**
+
+### 💬 QuickGPT (contributor)
+Full-stack AI chat app (React, Node.js, MongoDB, Gemini API), with an IEEE-format research paper.
+
+### 🛒 ShopSphere
+Full-stack e-commerce project built with Django, Django REST Framework, and React.
 
 ### 📊 India AQI Analysis (Power BI)
 Analysed **235,785 CPCB records**; identified Bihar as the most polluted state and PM10 as the dominant pollutant.
@@ -51,14 +66,8 @@ Analysed **235,785 CPCB records**; identified Bihar as the most polluted state a
 ### 💼 Data Jobs Market Dashboard (Power BI, v1 & v2)
 Explored **~479,000 job listings** with DAX measures, a star schema, and drill-through navigation.
 
-### 💬 Reddit Sentiment Analysis & Trend Dashboard
+### 🗣️ Reddit Sentiment Analysis & Trend Dashboard
 Python (VADER, NLTK) for preprocessing and sentiment scoring, with a 3-page Power BI dashboard built on DAX.
-
-### 🛒 ShopSphere
-Full-stack e-commerce project built with Django, Django REST Framework, and React.
-
-### 🤖 QuickGPT (contributor)
-Full-stack AI chat app (React, Node.js, MongoDB, Gemini API), with an IEEE-format research paper.
 
 ### 🚗 Car Manufacturing Data Analysis
 Exploratory analysis using Python data libraries.
@@ -84,7 +93,7 @@ Exploratory analysis using Python data libraries.
 
 ## 📫 Let's Connect
 
-I'm actively looking for opportunities. If you have a Data Analyst or Software Developer role in mind, or just want to talk about data and AI, reach out!
+I'm actively looking for **AI Engineer / Generative AI** opportunities. If you're hiring, or just want to talk about LLMs, RAG, or agents, reach out!
 
 - 📧 pradyumnabaral800@gmail.com
 - 💼 [linkedin.com/in/pradyumnabaral](https://linkedin.com/in/pradyumnabaral)
